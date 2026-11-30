@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Student Registration System",
+    "description": "Web Development: a system where students can register and have their information saved.",
+    "tech": ["HTML", "CSS", "PHP"]
+  },
+  {
+    "id": 2,
+    "title": "Portfolio Website",
+    "description": "Web Design: my professional portfolio with skills, projects, and a contact form.",
+    "tech": ["HTML", "CSS", "JavaScript", "PHP"]
+  },
+  {
+    "id": 3,
+    "title": "Eco-Hydro Power",
+    "description": "Innovation Project: an idea for producing clean energy from water.",
+    "tech": ["Research", "Design"]
+  }
+]
